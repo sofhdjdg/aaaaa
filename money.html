@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>家計簿</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>💰 家計簿</h1>
+
+
+<div class="card">
+
+
+<input id="amount" 
+placeholder="金額（例：500）">
+
+
+<input id="memo" 
+placeholder="内容（例：昼ご飯）">
+
+
+<button onclick="addMoney()">
+追加
+</button>
+
+
+</div>
+
+
+<div class="card">
+
+<h2>
+今日の支出
+</h2>
+
+
+<h3 id="total">
+0円
+</h3>
+
+
+<ul id="moneyList"></ul>
+
+
+</div>
+
+
+<a href="index.html">
+🏠 ホームへ戻る
+</a>
+
+
+</div>
+
+<div class="bottom-menu">
+
+<button onclick="location.href='index.html'">
+🏠<br>ホーム
+</button>
+
+<button onclick="location.href='task.html'">
+📚<br>課題
+</button>
+
+<button onclick="location.href='timetable.html'">
+📅<br>時間割
+</button>
+
+<button onclick="location.href='money.html'">
+💰<br>家計簿
+</button>
+
+<button onclick="location.href='shift.html'">
+💼<br>バイト
+</button>
+
+</div>
+
+<script src="money.js"></script>
+
+
+</body>
+
+</html>

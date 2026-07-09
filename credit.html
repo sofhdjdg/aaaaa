@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>単位管理</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+<div class="container">
+
+<h1>🎓 単位管理</h1>
+
+
+<div class="card">
+
+<input id="subject"
+placeholder="科目名">
+
+
+<input id="credit"
+placeholder="単位数（例：2）">
+
+
+<select id="type">
+
+<option value="必修">
+必修
+</option>
+
+<option value="選択">
+選択
+</option>
+
+</select>
+
+
+<button onclick="addCredit()">
+追加
+</button>
+
+
+</div>
+
+
+<div class="card">
+
+<h2>
+取得単位
+</h2>
+
+
+<h2 id="totalCredit">
+0単位
+</h2>
+
+
+<ul id="creditList"></ul>
+
+
+</div>
+
+
+<a href="index.html">
+🏠 ホームへ戻る
+</a>
+
+
+</div>
+
+<div class="bottom-menu">
+
+<button onclick="location.href='index.html'">
+🏠<br>ホーム
+</button>
+
+<button onclick="location.href='task.html'">
+📚<br>課題
+</button>
+
+<button onclick="location.href='timetable.html'">
+📅<br>時間割
+</button>
+
+<button onclick="location.href='money.html'">
+💰<br>家計簿
+</button>
+
+<button onclick="location.href='shift.html'">
+💼<br>バイト
+</button>
+
+</div>
+
+<script src="credit.js"></script>
+
+
+</body>
+
+</html>

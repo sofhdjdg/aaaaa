@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>メール作成</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+<h1>✉️ メール作成</h1>
+
+
+<div class="card">
+
+
+<input id="teacher"
+placeholder="教授名">
+
+
+<input id="className"
+placeholder="授業名">
+
+
+<select id="reason">
+
+<option value="体調不良">
+体調不良
+</option>
+
+<option value="家庭の事情">
+家庭の事情
+</option>
+
+<option value="就職活動">
+就職活動
+</option>
+
+</select>
+
+
+<button onclick="createMail()">
+文章作成
+</button>
+
+
+</div>
+
+
+
+<div class="card">
+
+
+<textarea 
+id="result"
+rows="10"
+placeholder="ここに文章が表示されます">
+
+</textarea>
+
+
+<button onclick="copyMail()">
+コピー
+</button>
+
+
+</div>
+
+
+
+<a href="index.html">
+🏠 ホームへ戻る
+</a>
+
+
+</div>
+
+<div class="bottom-menu">
+
+<button onclick="location.href='index.html'">
+🏠<br>ホーム
+</button>
+
+<button onclick="location.href='task.html'">
+📚<br>課題
+</button>
+
+<button onclick="location.href='timetable.html'">
+📅<br>時間割
+</button>
+
+<button onclick="location.href='money.html'">
+💰<br>家計簿
+</button>
+
+<button onclick="location.href='shift.html'">
+💼<br>バイト
+</button>
+
+</div>
+
+<script src="mail.js"></script>
+
+
+</body>
+
+</html>

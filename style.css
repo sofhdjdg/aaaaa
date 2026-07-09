@@ -1,0 +1,144 @@
+body{
+    margin:0;
+    background:#fff5f8;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    width:90%;
+    max-width:430px;
+    margin:auto;
+    padding:20px;
+}
+
+h1{
+    text-align:center;
+    color:#e89ab5;
+}
+
+.card{
+
+background:white;
+
+margin-top:15px;
+
+padding:20px;
+
+border-radius:20px;
+
+box-shadow:0 4px 10px rgba(0,0,0,.08);
+
+border:1px solid #ffe0ea;
+
+}
+
+.card h2{
+    margin-top:0;
+}
+
+.danger{
+    color:red;
+    font-weight:bold;
+}
+
+.menu{
+    margin-top:25px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+}
+
+button{
+
+padding:15px;
+
+border:none;
+
+border-radius:12px;
+
+background:#f3a6c1;
+
+color:white;
+
+font-size:16px;
+
+cursor:pointer;
+
+}
+button:hover{
+    background:#e88cab;
+}
+.bottom-menu{
+
+position:fixed;
+
+bottom:0;
+
+left:0;
+
+width:100%;
+
+background:white;
+
+display:flex;
+
+justify-content:space-around;
+
+padding:10px 0;
+
+box-shadow:0 -3px 10px rgba(0,0,0,.15);
+
+}
+
+
+.bottom-menu button{
+
+background:none;
+
+color:#e89ab5;
+
+font-size:12px;
+
+padding:5px;
+
+}
+
+.warning{
+
+color:#e889a8;
+
+font-weight:bold;
+
+}
+
+.high{
+
+color:#e88aa8;
+
+font-weight:bold;
+
+}
+
+
+.middle{
+
+color:#e6b65c;
+
+font-weight:bold;
+
+}
+
+
+.low{
+
+color:#80c98b;
+
+font-weight:bold;
+
+}
+
+.delete-btn{
+
+background:#f3a6c1;
+
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>時間割</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+<h1>📅 時間割</h1>
+
+
+<div class="card">
+
+<input id="day" placeholder="曜日（例：月）">
+
+<input id="period" placeholder="時限（例：1限）">
+
+<input id="subject" placeholder="授業名">
+
+<input id="room" placeholder="教室">
+
+
+<button onclick="addClass()">
+追加
+</button>
+
+
+</div>
+
+
+
+<div class="card">
+
+<ul id="classList"></ul>
+
+</div>
+
+
+<a href="index.html">
+🏠 ホームへ戻る
+</a>
+
+
+</div>
+
+<div class="bottom-menu">
+
+<button onclick="location.href='index.html'">
+🏠<br>ホーム
+</button>
+
+<button onclick="location.href='task.html'">
+📚<br>課題
+</button>
+
+<button onclick="location.href='timetable.html'">
+📅<br>時間割
+</button>
+
+<button onclick="location.href='money.html'">
+💰<br>家計簿
+</button>
+
+<button onclick="location.href='shift.html'">
+💼<br>バイト
+</button>
+
+</div>
+
+<script src="timetable.js"></script>
+
+
+</body>
+
+</html>
